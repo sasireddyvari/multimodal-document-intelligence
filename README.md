@@ -30,7 +30,7 @@ flowchart TD
 - Integrated native PDF table extraction with page identifiers and cell structure.
 - Established automated tests, synthetic extraction and review benchmarks, and Python CI validation.
 
-## Advantages and trade-offs
+## Extraction design
 
 | Design | Advantage |
 | --- | --- |
